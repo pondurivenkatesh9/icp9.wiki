@@ -10,7 +10,7 @@ SUSHMANTH MAKKENA
 
 CLASS ID : 18
 
-WIKI LINK : 
+WIKI LINK : https://github.com/sushmanthmakkena/icP-9/wiki/ICP-9
 
 ***
 
